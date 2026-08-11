@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  backend1_java:
+    build: ./backend1_java
+  backend2_csharp:
+    build: ./backend2_csharp
+  frontend_python:
+    build: ./frontend_python

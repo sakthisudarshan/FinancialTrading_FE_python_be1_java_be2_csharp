@@ -1,0 +1,2 @@
+Real-World Domain Architecture (AI-Powered Quantitative Financial Trading & Risk Analytics Platform):
+  backend1_java + backend2_csharp -> frontend_python

@@ -1,0 +1,9 @@
+{
+  "tool": "nuget-audit",
+  "language": "csharp",
+  "version": "net8.0",
+  "project_type": "C# Backend2",
+  "run": {
+    "command": "bash run_nuget_audit.sh"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "repository_name": "FinancialTrading_FE_python_be1_java_be2_csharp",
+  "default_baseline_branch": "FE_python312_BE1_java21_BE2_csharp8",
+  "total_version_branches": 600,
+  "baseline_versions": {
+    "frontend": "python (3.12)",
+    "backend1": "java (21)",
+    "backend2": "csharp (net8.0)"
+  },
+  "sample_version_branches": [
+    "FE_python26_BE1_java8_BE2_csharpnet45",
+    "FE_python26_BE1_java8_BE2_csharpnet472",
+    "FE_python26_BE1_java8_BE2_csharpnet48",
+    "FE_python26_BE1_java8_BE2_csharpnet60",
+    "FE_python26_BE1_java8_BE2_csharpnet70",
+    "FE_python26_BE1_java8_BE2_csharpnet80",
+    "FE_python26_BE1_java8_BE2_csharpnet90",
+    "FE_python26_BE1_java8_BE2_csharpnet100",
+    "FE_python26_BE1_java11_BE2_csharpnet45",
+    "FE_python26_BE1_java11_BE2_csharpnet472"
+  ]
+}
